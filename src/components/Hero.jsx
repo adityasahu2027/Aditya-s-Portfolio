@@ -1,5 +1,6 @@
-import React from 'react'
+
 import HeroImage from '../assets/hero-image.jpg'
+
 
 const Hero = () => {
   return (
@@ -13,7 +14,7 @@ const Hero = () => {
             , Full-Stack Developer & Data Analyst
         </h1>
         <p className='mt-4 text-lg text-gray-300'>
-            I specialize in building modern and responsive web applications.
+           Skilled in developing modern, responsive web applications and applying data analysis techniques for problem-solving and decision-making.
         </p>
         <div className='mt-8 space-x-4'>
             <button
@@ -24,7 +25,7 @@ const Hero = () => {
 
             <button
             className='bg-gradient-to-r from-pink-500 to-yellow-500 text-white
-            transform transition-transform duration-300 hover:scale-105 px-4 py-2 rounded-full'><a href='https://docs.google.com/document/d/13gVVE5FUWY53dZObd1lMDNRQxNuzDuYJm-RsluZ1vnY/edit?usp=sharing' target="_blank">Resume</a></button>
+            transform transition-transform duration-300 hover:scale-105 px-4 py-2 rounded-full'><a href='/aditya_resume.pdf' target="_blank">Resume</a></button>
         </div>
 
     </div>

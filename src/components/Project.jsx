@@ -1,6 +1,5 @@
 import React from "react";
 import gofood from "../assets/gofood.jpeg";
-import airbnb from "../assets/airbnb clone.png";
 import bookstore from "../assets/bookstore.png";
 import churnAnalysis from "../assets/DA/churnAnalysis.jpeg"
 import creditcard from "../assets/DA/creditcard.png"
@@ -31,26 +30,13 @@ const Projects = () => {
             </a>
           </div>
 
-          <div className="bg-gray-800 p-6 rounded-lg hover:shadow-lg transform transition-transform duration-300 hover:scale-105">
-            <img src={airbnb} alt="Airbnb Clone" className="rounded-lg mb-4 w-full h-48 object-cover" />
-            <h3 className="text-2xl font-bold mb-2">Airbnb Clone</h3>
-            <p className="text-gray-400 mb-4">MERN Stack</p>
-            <a
-              href="#"
-              className="inline-block bg-gradient-to-r from-green-400 to-blue-500 text-white px-4 py-2 rounded-full"
-              target="_blank"
-              rel="noopener noreferrer"
-            >
-              Preview
-            </a>
-          </div>
 
           <div className="bg-gray-800 p-6 rounded-lg hover:shadow-lg transform transition-transform duration-300 hover:scale-105">
-            <img src={bookstore} alt="Airbnb Clone" className="rounded-lg mb-4 w-full h-48 object-cover" />
+            <img src={bookstore} alt="bookStore" className="rounded-lg mb-4 w-full h-48 object-cover" />
             <h3 className="text-2xl font-bold mb-2">BookStore</h3>
             <p className="text-gray-400 mb-4">MERN Stack</p>
             <a
-              href="#"
+              href="https://bookstore-indweb.netlify.app/"
               className="inline-block bg-gradient-to-r from-green-400 to-blue-500 text-white px-4 py-2 rounded-full"
               target="_blank"
               rel="noopener noreferrer"
@@ -59,19 +45,7 @@ const Projects = () => {
             </a>
           </div>
 
-            <div className="bg-gray-800 p-6 rounded-lg hover:shadow-lg transform transition-transform duration-300 hover:scale-105">
-            <img src={bookstore} alt="Airbnb Clone" className="rounded-lg mb-4 w-full h-48 object-cover" />
-            <h3 className="text-2xl font-bold mb-2">Loading</h3>
-            <p className="text-gray-400 mb-4">MERN Stack</p>
-            <a
-              href="#"
-              className="inline-block bg-gradient-to-r from-green-400 to-blue-500 text-white px-4 py-2 rounded-full"
-              target="_blank"
-              rel="noopener noreferrer"
-            >
-              Preview
-            </a>
-          </div>
+           
         </div>
 
         {/* Separator Line */}
